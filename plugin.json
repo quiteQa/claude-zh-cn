@@ -1,0 +1,9 @@
+{
+  "id": "claude-zh-cn",
+  "name": "Claude 简体中文",
+  "version": "0.1.0",
+  "description": "接管 3P 前端的 i18n 词库加载：语言白名单加入 zh-Hans，/i18n/zh-Hans.json 等改由本插件提供中文词库",
+  "main": "main.cjs",
+  "renderer": "renderer.js",
+  "repository": "quiteQa/claude-zh-cn"
+}
